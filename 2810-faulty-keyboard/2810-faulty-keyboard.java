@@ -1,17 +1,13 @@
 class Solution {
     public String finalString(String s) {
-      String ans ="";
+      StringBuilder sb = new StringBuilder();
       for(int i=0;i<s.length();i++){
         if(s.charAt(i)=='i'){
-            StringBuilder reversed = new StringBuilder();
-            for(int j=ans.length()-1;j>=0;j--){
-                reversed.append(ans.charAt(j));
-            }
-            ans=reversed.toString();
+            sb.reverse();
         }else{
-            ans+=s.charAt(i);
+            sb.append(s.charAt(i));
         }
       }
-      return ans ;
+      return sb.toString();
     }
 }
