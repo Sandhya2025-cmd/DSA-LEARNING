@@ -3,17 +3,18 @@ class Solution {
        char[] arr = s.toCharArray();
        int i=0,j=s.length()-1;
        while(i<j){
-         if(!isVowel(s.charAt(i))){
+         while(i<j &&  !isVowel(s.charAt(i))){
             i++;
-         }else if(!isVowel(s.charAt(j))){
+         }
+         while(i<j && !isVowel(s.charAt(j))){
             j--;
-         }else{
+         }
+
             char ch=arr[i];
             arr[i]=arr[j];
             arr[j]=ch;
             i++;
             j--;
-         }
        } 
        String ans = new String(arr);
        return ans;
