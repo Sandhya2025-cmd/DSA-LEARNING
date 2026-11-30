@@ -1,15 +1,16 @@
 class Solution {
     public int appendCharacters(String s, String t) {
-        int l=0,r=0,c=0;
-        while(l<s.length() && r<t.length()){
-            if(t.charAt(r)!=s.charAt(l)){
-                c++;
-                l++;
-            }else{
-                l++;
-                r++;
+        int i = 0;
+        int j = 0;
+        int m = s.length();
+        int n = t.length();
+
+        while(i<m && j<n){
+            if(s.charAt(i)==t.charAt(j)){
+                j++;
             }
+            i++;
         }
-        return t.length()-r;
+        return n-j;
     }
 }
