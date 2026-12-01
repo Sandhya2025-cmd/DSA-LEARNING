@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0771-jewels-and-stones) |
 | [0917-reverse-only-letters](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0917-reverse-only-letters) |
+| [0925-long-pressed-name](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0925-long-pressed-name) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0944-delete-columns-to-make-sorted) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1408-string-matching-in-an-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1408-string-matching-in-an-array) |
@@ -469,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0832-flipping-an-image) |
 | [0845-longest-mountain-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0845-longest-mountain-in-array) |
 | [0917-reverse-only-letters](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0917-reverse-only-letters) |
+| [0925-long-pressed-name](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1768-merge-strings-alternately) |
