@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3866-first-unique-even-element](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3866-first-unique-even-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Math
 |  |
 | ------- |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2475-number-of-unequal-triplets-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3024-type-of-triangle](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3024-type-of-triangle) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Polygons
 |  |
 | ------- |
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Stack
 |  |
 | ------- |
@@ -487,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [2905-find-indices-with-index-and-value-difference-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Queue
 |  |
 | ------- |
