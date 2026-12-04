@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2810-faulty-keyboard) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3798-largest-even-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3798-largest-even-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -496,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [2905-find-indices-with-index-and-value-difference-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Queue
