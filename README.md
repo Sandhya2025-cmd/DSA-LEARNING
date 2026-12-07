@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0680-valid-palindrome-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0771-jewels-and-stones) |
+| [0844-backspace-string-compare](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0925-long-pressed-name) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0944-delete-columns-to-make-sorted) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0844-backspace-string-compare) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1389-create-target-array-in-the-given-order) |
 | [1646-get-maximum-in-generated-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1646-get-maximum-in-generated-array) |
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0145-binary-tree-postorder-traversal) |
+| [0844-backspace-string-compare](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0844-backspace-string-compare) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2000-reverse-prefix-of-word](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2000-reverse-prefix-of-word) |
@@ -480,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0680-valid-palindrome-ii) |
 | [0832-flipping-an-image](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0844-backspace-string-compare) |
 | [0845-longest-mountain-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0845-longest-mountain-in-array) |
 | [0917-reverse-only-letters](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0925-long-pressed-name) |
