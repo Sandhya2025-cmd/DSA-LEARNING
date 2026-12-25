@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0078-subsets) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0054-spiral-matrix) |
 | [0832-flipping-an-image](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0844-backspace-string-compare) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
 | [0832-flipping-an-image](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0832-flipping-an-image) |
 | [1572-matrix-diagonal-sum](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1572-matrix-diagonal-sum) |
