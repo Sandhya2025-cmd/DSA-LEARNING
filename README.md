@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3866-first-unique-even-element) |
 ## String
 |  |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3866-first-unique-even-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/4014-minimum-total-price-after-applying-discounts) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2810-faulty-keyboard) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3360-stone-removal-game](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -323,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3024-type-of-triangle](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3024-type-of-triangle) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3842-toggle-light-bulbs) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Polygons
 |  |
