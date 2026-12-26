@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0204-count-primes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0509-fibonacci-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0836-rectangle-overlap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -575,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0021-merge-two-sorted-lists) |
+| [0509-fibonacci-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0509-fibonacci-number) |
 | [0845-longest-mountain-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0845-longest-mountain-in-array) |
 ## Boyer–Moore String-Search Algorithm
 |  |
@@ -635,4 +638,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0204-count-primes) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
