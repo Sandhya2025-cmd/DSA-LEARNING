@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/2652-sum-multiples) |
 | [3024-type-of-triangle](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3024-type-of-triangle) |
+| [3099-harshad-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3099-harshad-number) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
