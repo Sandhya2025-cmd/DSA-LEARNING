@@ -8,8 +8,7 @@ class Solution {
     public int Mincost(int i,int[] arr){
         if(i>=arr.length) return 0;
         if(dp[i]!=-1) return dp[i];
-        int step1 = arr[i]+Mincost(i+1,arr);
-        int step2= arr[i]+Mincost(i+2,arr);
-        return dp[i]=Math.min(step1,step2);
+        dp[i] = arr[i]+ Math.min(Mincost(i+1,arr),Mincost(i+2,arr));
+        return dp[i];
     }
 }
