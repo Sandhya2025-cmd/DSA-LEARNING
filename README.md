@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0169-majority-element) |
+| [0198-house-robber](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0240-search-a-2d-matrix-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -599,6 +600,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0509-fibonacci-number) |
 | [0845-longest-mountain-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0845-longest-mountain-in-array) |
