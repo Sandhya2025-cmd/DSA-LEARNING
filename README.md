@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0674-longest-continuous-increasing-subsequence](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0697-degree-of-an-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0705-design-hashset) |
+| [0746-min-cost-climbing-stairs](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0746-min-cost-climbing-stairs) |
 | [0832-flipping-an-image](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0832-flipping-an-image) |
 | [0845-longest-mountain-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0845-longest-mountain-in-array) |
 | [0860-lemonade-change](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0860-lemonade-change) |
@@ -603,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0746-min-cost-climbing-stairs) |
 | [0845-longest-mountain-in-array](https://github.com/Sandhya2025-cmd/DSA-LEARNING/tree/master/0845-longest-mountain-in-array) |
 ## Boyer–Moore String-Search Algorithm
 |  |
